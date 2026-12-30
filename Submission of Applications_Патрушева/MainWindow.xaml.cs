@@ -20,6 +20,7 @@ namespace Submission_of_Applications_Патрушева
     /// </summary>
     public partial class MainWindow : Window
     {
+        Frame frame;
         public MainWindow()
         {
             InitializeComponent();
